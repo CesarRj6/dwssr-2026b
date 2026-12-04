@@ -1,8 +1,12 @@
 import express from 'express';
-import renderHome from './home.controller.js';
+import { renderHome, about } from './home.controller.js';
 
 const homeRouter = express.Router();
 
-homeRouter.get('/', renderHome);
+// GET '/', '/home', '/index'
+homeRouter.get(['/', '/home', '/index'], renderHome);
+
+// GET '/about'
+homeRouter.get('/about', about);
 
 export default homeRouter;
