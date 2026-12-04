@@ -5,8 +5,5 @@
     "target": "esnext",
     "checkJs": false
   },
-  "include": [
-    "server/**/*",
-    "src/**/*"
-  ]
+  "include": ["server/**/*", "src/**/*"]
 }

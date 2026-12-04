@@ -12,7 +12,7 @@ export default function configureHandlebars(app) {
   const exphbs = createHbsEngine({
     extname: '.hbs',
     layoutsDir: path.join(__dirname, '../views'), // 👈 Aquí le indicamos dónde está el layout
-    defaultLayout: 'layout',                     // 👈 Aquí le decimos que se llama layout.hbs
+    defaultLayout: 'layout', // 👈 Aquí le decimos que se llama layout.hbs
   });
 
   // Registrando el Helper de Vite

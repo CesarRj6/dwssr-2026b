@@ -1,6 +1,8 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @source "../../server/views/**/*.hbs";
 
 @plugin "daisyui" {
-  themes: emerald --default, cupcake;
+  themes:
+    emerald --default,
+    cupcake;
 }

@@ -43,9 +43,7 @@ function viteAssets() {
 
 /*
 Función registradora del helper de Handlebars 
-*/ 
+*/
 export default function registerViteHelper(hbs) {
-  hbs.registerHelper('viteAssets', () => 
-     new hbs.SafeString(viteAssets())
-  );
+  hbs.registerHelper('viteAssets', () => new hbs.SafeString(viteAssets()));
 }

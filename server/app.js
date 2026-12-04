@@ -5,7 +5,6 @@ import cookieParser from 'cookie-parser';
 import morgan from 'morgan';
 import { fileURLToPath } from 'node:url';
 
- 
 import addRoutes from '#routes/index.js';
 import configureHandlebars from './lib/handlebars.js';
 import logger from './lib/winston.js';
